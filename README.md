@@ -4,7 +4,7 @@
 
 Yo, my names Aster but you can call me Star or Moon
 
-I kin Bakugo (doubles bkdk)
+I kin Bakugo (doubles, bkdk interact | BKDK, Izucha, TogaChako haters dni)
 
 <img width="735" height="675" alt="image" src="https://github.com/user-attachments/assets/a92417cf-8aef-49af-a7c5-5ff891c3c71d" />
 
